@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Number Comparison Tool</title>
+</head>
+<body>
+    <h1>Compare Numbers </h1>
+    <form method="POST">
+        <label for="text1">Text 1:</label><br>
+        <textarea id="text1" name="text1" rows="15" cols="40">{{ text1 }}</textarea><br><br>
+
+        <label for="text2">Text 2:</label><br>
+        <textarea id="text2" name="text2" rows="15" cols="40">{{ text2 }}</textarea><br><br>
+
+        <button type="submit">Compare</button>
+    </form>
+
+    {% if result %}
+        <h2>Result:</h2>
+        <p>{{ result | safe }}</p>
+    {% endif %}
+</body>
+</html>
